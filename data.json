@@ -1,0 +1,2067 @@
+{
+  "users": [
+    {
+      "id": "admin-1",
+      "username": "admin",
+      "email": "aimsest2022@gmail.com",
+      "passwordHash": "$2b$10$c.ViWtrSHsnnvRtlYddsYevJ6wrFFQJBM4odmZU2irqZ.2DSHTqPu",
+      "role": "admin",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:31.794Z"
+    },
+    {
+      "id": "voter-1",
+      "username": "AIMS_STUDENT_001",
+      "email": "aims_student_001@aims.edu",
+      "passwordHash": "$2b$10$B9HAs0ol63lD8OEQmYIu0eTK1xUAbL2HxytUZ/ANmV0xrl6n2Dt1.",
+      "role": "voter",
+      "hasVoted": [
+        "1",
+        "3",
+        "5",
+        "4"
+      ],
+      "createdAt": "2026-05-15T06:42:31.863Z"
+    },
+    {
+      "id": "voter-2",
+      "username": "AIMS_STUDENT_002",
+      "email": "aims_student_002@aims.edu",
+      "passwordHash": "$2b$10$wZaZHPXMdpWtYcq2q4UUBujLfLoWkUkVyNUd4Nyn9kkYqSIgs/xIG",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:31.930Z"
+    },
+    {
+      "id": "voter-3",
+      "username": "AIMS_STUDENT_003",
+      "email": "aims_student_003@aims.edu",
+      "passwordHash": "$2b$10$.4if0NlPubBG8QIhTcaoj.ak9/zGsahPBkA6sEuGhRzwMxytBOblu",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:31.997Z"
+    },
+    {
+      "id": "voter-4",
+      "username": "AIMS_STUDENT_004",
+      "email": "aims_student_004@aims.edu",
+      "passwordHash": "$2b$10$jZ4omxS/wVBtKuPHuvjt0uFKNbcON72VYRTyDn6l/ZgLkK7w2rNpS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.065Z"
+    },
+    {
+      "id": "voter-5",
+      "username": "AIMS_STUDENT_005",
+      "email": "aims_student_005@aims.edu",
+      "passwordHash": "$2b$10$lVqmhePkiQOFbJjjY.tGuuPIf.yY4Fg.l3pUFKOBdnwhe.mPmczFu",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.132Z"
+    },
+    {
+      "id": "voter-6",
+      "username": "AIMS_STUDENT_006",
+      "email": "aims_student_006@aims.edu",
+      "passwordHash": "$2b$10$AoU5jbU/8QvKBdDQQE7vU.JSASyDc4yOi11xd9soHn9sdgijqhDJG",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.198Z"
+    },
+    {
+      "id": "voter-7",
+      "username": "AIMS_STUDENT_007",
+      "email": "aims_student_007@aims.edu",
+      "passwordHash": "$2b$10$ad2/M6eKay5azQBw1dtMO.9TY8zeKnW8c.Ip66J9VZunfgtMQT.PO",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.265Z"
+    },
+    {
+      "id": "voter-8",
+      "username": "AIMS_STUDENT_008",
+      "email": "aims_student_008@aims.edu",
+      "passwordHash": "$2b$10$2lnb7AyMMGJFEEg9l/SrP.yq7KBVINLk3Ml7OzrYASRQHEriFUqYe",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.330Z"
+    },
+    {
+      "id": "voter-9",
+      "username": "AIMS_STUDENT_009",
+      "email": "aims_student_009@aims.edu",
+      "passwordHash": "$2b$10$K8HPnOJfoUsCTEXaj.4/w.97UR6Zko0vmos1EBFw7wjpxq9LjbhBm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.395Z"
+    },
+    {
+      "id": "voter-10",
+      "username": "AIMS_STUDENT_010",
+      "email": "aims_student_010@aims.edu",
+      "passwordHash": "$2b$10$0YOcIvY5TUMssU5DUnsXFOq48nCbZTQgLJDds//4TRpLCs7CoyDJW",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.462Z"
+    },
+    {
+      "id": "voter-11",
+      "username": "AIMS_STUDENT_011",
+      "email": "aims_student_011@aims.edu",
+      "passwordHash": "$2b$10$RPNJgkCwgljAGf1tPXB0NupjygwPi6zwgaeyFIWgp7KDyISkZscKG",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.529Z"
+    },
+    {
+      "id": "voter-12",
+      "username": "AIMS_STUDENT_012",
+      "email": "aims_student_012@aims.edu",
+      "passwordHash": "$2b$10$URwcx6J2AAYAkgU8htFZr.7HIqm44wufbchLLRMsazYxTCf6K8saS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.596Z"
+    },
+    {
+      "id": "voter-13",
+      "username": "AIMS_STUDENT_013",
+      "email": "aims_student_013@aims.edu",
+      "passwordHash": "$2b$10$WLRzxDqDTzQKqH.Ng.f5K.jLNWznhRJuq.yi1GCbzxyJNvElIZpDm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.661Z"
+    },
+    {
+      "id": "voter-14",
+      "username": "AIMS_STUDENT_014",
+      "email": "aims_student_014@aims.edu",
+      "passwordHash": "$2b$10$cCPLlnduhqjcF.zrdEOz1eLKgRqsmY2dws.VqJS/HbjkwL3h7gVJe",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.726Z"
+    },
+    {
+      "id": "voter-15",
+      "username": "AIMS_STUDENT_015",
+      "email": "aims_student_015@aims.edu",
+      "passwordHash": "$2b$10$uU8iYWVZsouL6syr7g6/i.nOzRMCq8kfKOSRLZ8deBjiw.iYsAOsi",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.793Z"
+    },
+    {
+      "id": "voter-16",
+      "username": "AIMS_STUDENT_016",
+      "email": "aims_student_016@aims.edu",
+      "passwordHash": "$2b$10$.tvKJp6H8yx4nbktVxIXIuS2X1R.3avI5dKoMVrcPEb8i//48WM8C",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.861Z"
+    },
+    {
+      "id": "voter-17",
+      "username": "AIMS_STUDENT_017",
+      "email": "aims_student_017@aims.edu",
+      "passwordHash": "$2b$10$LyLKTal8qc/z.IlVgI97GeS6iueyS8FO/58ZviwBAVtUpPFtyOcQu",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.927Z"
+    },
+    {
+      "id": "voter-18",
+      "username": "AIMS_STUDENT_018",
+      "email": "aims_student_018@aims.edu",
+      "passwordHash": "$2b$10$ggY/9C4p60Ds9j.jlbtpeOM1YoyRP1XSMPi8yJUIOVsKvCUsOFn/a",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:32.994Z"
+    },
+    {
+      "id": "voter-19",
+      "username": "AIMS_STUDENT_019",
+      "email": "aims_student_019@aims.edu",
+      "passwordHash": "$2b$10$WGLEnesp2SPTxWJX9aiA/u9IwE9Urj5obaTl8Kkz.9K/bZOX7m0qi",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.060Z"
+    },
+    {
+      "id": "voter-20",
+      "username": "AIMS_STUDENT_020",
+      "email": "aims_student_020@aims.edu",
+      "passwordHash": "$2b$10$hoQFw6FLus1WEAAdLFBt0eHovMaEIQNTuf/BhTVtmxtpZ31i/Goqa",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.126Z"
+    },
+    {
+      "id": "voter-21",
+      "username": "AIMS_STUDENT_021",
+      "email": "aims_student_021@aims.edu",
+      "passwordHash": "$2b$10$JeQHUqbABlvOvpN8HLQlDuSPf6wBGusPqlWhyHHjVnTgZ/lZSdpk2",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.192Z"
+    },
+    {
+      "id": "voter-22",
+      "username": "AIMS_STUDENT_022",
+      "email": "aims_student_022@aims.edu",
+      "passwordHash": "$2b$10$Zss3P58DDEr55esycNxfFOq2uvgFvf2biiqeoAMYgJOLDTLhZksje",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.260Z"
+    },
+    {
+      "id": "voter-23",
+      "username": "AIMS_STUDENT_023",
+      "email": "aims_student_023@aims.edu",
+      "passwordHash": "$2b$10$BsJ5x1Kw6dWGO/.ZIa8FieYVM2ckTBdYzuoZ1duS7G4bde25/EJ9m",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.326Z"
+    },
+    {
+      "id": "voter-24",
+      "username": "AIMS_STUDENT_024",
+      "email": "aims_student_024@aims.edu",
+      "passwordHash": "$2b$10$cUJIuTtkV4Rc65lziwWvyOT6VtVdVRPnj1cfEzEYwkcPqpqCMv5mS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.392Z"
+    },
+    {
+      "id": "voter-25",
+      "username": "AIMS_STUDENT_025",
+      "email": "aims_student_025@aims.edu",
+      "passwordHash": "$2b$10$5twpasjksYRZMWBxPuqyuuy.ON9ZCxKGGsQuO/Xaqmz41Y2UeH/HS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.458Z"
+    },
+    {
+      "id": "voter-26",
+      "username": "AIMS_STUDENT_026",
+      "email": "aims_student_026@aims.edu",
+      "passwordHash": "$2b$10$dU0oNZxPyCS7K099JSFV1e1XJrbPjqmUY1vzGdQLPN7WCEeouifwS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.525Z"
+    },
+    {
+      "id": "voter-27",
+      "username": "AIMS_STUDENT_027",
+      "email": "aims_student_027@aims.edu",
+      "passwordHash": "$2b$10$J5LxgJ4//kOARU5QN0CEfO9R/ukAVDINuB.YKK6f.1RNnUdwecBBe",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.591Z"
+    },
+    {
+      "id": "voter-28",
+      "username": "AIMS_STUDENT_028",
+      "email": "aims_student_028@aims.edu",
+      "passwordHash": "$2b$10$8T.Ob3/KilTCVAsnIxhPmOO8oPuryoJ95oK5qzDiQ4E1XfGH.4KJK",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.657Z"
+    },
+    {
+      "id": "voter-29",
+      "username": "AIMS_STUDENT_029",
+      "email": "aims_student_029@aims.edu",
+      "passwordHash": "$2b$10$GJ0ZH4F0ddEG0LMzAx0eHuv2qxriaYYYAgKI.mbcdb3T6u8E9gCfm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.724Z"
+    },
+    {
+      "id": "voter-30",
+      "username": "AIMS_STUDENT_030",
+      "email": "aims_student_030@aims.edu",
+      "passwordHash": "$2b$10$7wm7gF69JJtklc8tIS.SfOkaYogcAroSeHp4gJAnImTQooxtc1OP2",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.790Z"
+    },
+    {
+      "id": "voter-31",
+      "username": "AIMS_STUDENT_031",
+      "email": "aims_student_031@aims.edu",
+      "passwordHash": "$2b$10$fq7NUBE0ap8KAmw4KglMJ.PsXUaqo8No08pSD5U9QMs7XtEipYBV.",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.857Z"
+    },
+    {
+      "id": "voter-32",
+      "username": "AIMS_STUDENT_032",
+      "email": "aims_student_032@aims.edu",
+      "passwordHash": "$2b$10$i0ARpkeJzJY6N3NhBOeY5uXzvIredZTI.vb2WQejoOs1lsFBsR7Hm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.923Z"
+    },
+    {
+      "id": "voter-33",
+      "username": "AIMS_STUDENT_033",
+      "email": "aims_student_033@aims.edu",
+      "passwordHash": "$2b$10$lF5FGP9Qm.TRwXz7nyy2mudtqUgGQ7/xFkQs3H86qToxUeLpctWEq",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:33.989Z"
+    },
+    {
+      "id": "voter-34",
+      "username": "AIMS_STUDENT_034",
+      "email": "aims_student_034@aims.edu",
+      "passwordHash": "$2b$10$6t./Mb/vNMqO2KfH7J3w3u0yYzA4yRO/TEqVdR.W2DRAqGMmYTd6a",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.055Z"
+    },
+    {
+      "id": "voter-35",
+      "username": "AIMS_STUDENT_035",
+      "email": "aims_student_035@aims.edu",
+      "passwordHash": "$2b$10$hYoLOWXu1CuYp.XIvHYZvuElYNLkRjT/a1qNdwjL3Fo9vbLbRxk0S",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.121Z"
+    },
+    {
+      "id": "voter-36",
+      "username": "AIMS_STUDENT_036",
+      "email": "aims_student_036@aims.edu",
+      "passwordHash": "$2b$10$I.w0C.HkqsiDYzGLKFD8FuxTNJ0R7e/5ZU9O42C9VRWjBWBQJLlqW",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.187Z"
+    },
+    {
+      "id": "voter-37",
+      "username": "AIMS_STUDENT_037",
+      "email": "aims_student_037@aims.edu",
+      "passwordHash": "$2b$10$6pb4tv06GMIcjzviUOgiiOUr2sSPjfiVb7SnKvrMhrjdOcahQGRLS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.253Z"
+    },
+    {
+      "id": "voter-38",
+      "username": "AIMS_STUDENT_038",
+      "email": "aims_student_038@aims.edu",
+      "passwordHash": "$2b$10$WfqXhMtgo0TIQUhldQ99H.0V6c6KVcD43AokdfmM9bOurmrF32p2W",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.319Z"
+    },
+    {
+      "id": "voter-39",
+      "username": "AIMS_STUDENT_039",
+      "email": "aims_student_039@aims.edu",
+      "passwordHash": "$2b$10$3bzF34WTE.8MVYGVUWVWcOno6x8oqnUoIOUw/vx.ERWuKBYMf3irW",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.386Z"
+    },
+    {
+      "id": "voter-40",
+      "username": "AIMS_STUDENT_040",
+      "email": "aims_student_040@aims.edu",
+      "passwordHash": "$2b$10$9aiPYm5V9tmjTRmwMGGSiuTQpA6TPZCtiCdhWb2zAEX5XkBLRxr46",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.452Z"
+    },
+    {
+      "id": "voter-41",
+      "username": "AIMS_STUDENT_041",
+      "email": "aims_student_041@aims.edu",
+      "passwordHash": "$2b$10$SxFGsgqQmVq3NY3IyS3rseSXy9mzLccL5YgEFnkI.XkDRTMgfGaXy",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.519Z"
+    },
+    {
+      "id": "voter-42",
+      "username": "AIMS_STUDENT_042",
+      "email": "aims_student_042@aims.edu",
+      "passwordHash": "$2b$10$DVMCRMqJ0EYKtYxpcluP4uHPC6acdxNp2rWfsS/38Ibq52tynY2tm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.585Z"
+    },
+    {
+      "id": "voter-43",
+      "username": "AIMS_STUDENT_043",
+      "email": "aims_student_043@aims.edu",
+      "passwordHash": "$2b$10$ziGaFHEQi/BcJRM8iAEPr.rp3a5TTaKhZyPStZcKSQBhkdlgrCkyG",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.652Z"
+    },
+    {
+      "id": "voter-44",
+      "username": "AIMS_STUDENT_044",
+      "email": "aims_student_044@aims.edu",
+      "passwordHash": "$2b$10$ZzWSI0XKB4IBQ80Ozn0cBeqzylD/J6DRNO6qF5Lo5cfQTyLmqAm8C",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.720Z"
+    },
+    {
+      "id": "voter-45",
+      "username": "AIMS_STUDENT_045",
+      "email": "aims_student_045@aims.edu",
+      "passwordHash": "$2b$10$3ijsCZLMi1Nzy2nMZy3WWuwHhOj6LiwA9mNFCjblt7hsAffsyCKuy",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.788Z"
+    },
+    {
+      "id": "voter-46",
+      "username": "AIMS_STUDENT_046",
+      "email": "aims_student_046@aims.edu",
+      "passwordHash": "$2b$10$PqaAHpe3v5j6itGdBdrst.sUS7BjN.P/M8PGzFheVbugH7IPn/3HK",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.854Z"
+    },
+    {
+      "id": "voter-47",
+      "username": "AIMS_STUDENT_047",
+      "email": "aims_student_047@aims.edu",
+      "passwordHash": "$2b$10$SXjWtcu9CmGjBzQmhqirveCc01.HCtXi.W0ytcT7B0DjdwFE6/oiy",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.921Z"
+    },
+    {
+      "id": "voter-48",
+      "username": "AIMS_STUDENT_048",
+      "email": "aims_student_048@aims.edu",
+      "passwordHash": "$2b$10$fRx3F9XqMwDZiujzcuq4Medtt53M2dB0sPlRXWh9n3679jCPNfide",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:34.987Z"
+    },
+    {
+      "id": "voter-49",
+      "username": "AIMS_STUDENT_049",
+      "email": "aims_student_049@aims.edu",
+      "passwordHash": "$2b$10$7vhLvecPDWBM3Q.ocqgBDeOtrXB4hPpMibk6y.4UGD6hTv1AQWLw2",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.053Z"
+    },
+    {
+      "id": "voter-50",
+      "username": "AIMS_STUDENT_050",
+      "email": "aims_student_050@aims.edu",
+      "passwordHash": "$2b$10$Ygl4e3NdwQas27zyzXqRoe1uknVkGIJrflsXXEnfZ7hwIIfomeTBu",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.119Z"
+    },
+    {
+      "id": "voter-51",
+      "username": "AIMS_STUDENT_051",
+      "email": "aims_student_051@aims.edu",
+      "passwordHash": "$2b$10$vIIFFKekf0JD1CF9.9SgPOOYbvRY67LY9bBqGdgGQAoHW4ulZ6pma",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.185Z"
+    },
+    {
+      "id": "voter-52",
+      "username": "AIMS_STUDENT_052",
+      "email": "aims_student_052@aims.edu",
+      "passwordHash": "$2b$10$oVy2gUjAKRx7SYeLIZify.Wn0UrK7jtmyLx3zCwmu72pCqHEy897y",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.252Z"
+    },
+    {
+      "id": "voter-53",
+      "username": "AIMS_STUDENT_053",
+      "email": "aims_student_053@aims.edu",
+      "passwordHash": "$2b$10$Zezt.ruV0sJ7O/tviLOhgeAMvdriuDr3vCxUef6pMCE0VRG6qpFgS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.318Z"
+    },
+    {
+      "id": "voter-54",
+      "username": "AIMS_STUDENT_054",
+      "email": "aims_student_054@aims.edu",
+      "passwordHash": "$2b$10$O3rM0rwIasVDFL4yVuVhw.Yw.RHxaL2oCFRS4USWPcHrZLo9/6PG.",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.385Z"
+    },
+    {
+      "id": "voter-55",
+      "username": "AIMS_STUDENT_055",
+      "email": "aims_student_055@aims.edu",
+      "passwordHash": "$2b$10$bC4AuNgZU.Ct713UP9Pj2ueaA0sG9pjwKvgNf//ihXlbTCFPoIwoy",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.452Z"
+    },
+    {
+      "id": "voter-56",
+      "username": "AIMS_STUDENT_056",
+      "email": "aims_student_056@aims.edu",
+      "passwordHash": "$2b$10$8JaAQ9eRNkg03HcMmQQwOOHPofAraWyp./NVWZTM7eO7/lr4zqePa",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.518Z"
+    },
+    {
+      "id": "voter-57",
+      "username": "AIMS_STUDENT_057",
+      "email": "aims_student_057@aims.edu",
+      "passwordHash": "$2b$10$rZxx8JUnAYxlk/21cWrSgOKLsDmyFsN/zRCUEsKVpIM8K7ekfxHD6",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.584Z"
+    },
+    {
+      "id": "voter-58",
+      "username": "AIMS_STUDENT_058",
+      "email": "aims_student_058@aims.edu",
+      "passwordHash": "$2b$10$BpDWVEWy80SCSYziMHTlmebe5pk10l7g/2KKRpOhO3gtanGsoFQhm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.652Z"
+    },
+    {
+      "id": "voter-59",
+      "username": "AIMS_STUDENT_059",
+      "email": "aims_student_059@aims.edu",
+      "passwordHash": "$2b$10$BAONWjlKa4q3jPRvEURu1uvxYrsxGqT1H/7W8y0bfpwKBb27hL9VK",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.720Z"
+    },
+    {
+      "id": "voter-60",
+      "username": "AIMS_STUDENT_060",
+      "email": "aims_student_060@aims.edu",
+      "passwordHash": "$2b$10$UqixN2xoC7oH.4Qbi.J74OBtAKkdYrne4iKNG/.JxUILHmMbb2EJ6",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.787Z"
+    },
+    {
+      "id": "voter-61",
+      "username": "AIMS_STUDENT_061",
+      "email": "aims_student_061@aims.edu",
+      "passwordHash": "$2b$10$KEmeHKk6HnU6ADMR2cT0uu2uSDxjC8878JyFsJ9qmSlppxzWpv6B6",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.853Z"
+    },
+    {
+      "id": "voter-62",
+      "username": "AIMS_STUDENT_062",
+      "email": "aims_student_062@aims.edu",
+      "passwordHash": "$2b$10$p2Ye6Yg4yk/CgzMmEDlcfu6K7Qa7ibCj/xSbU/EOFjhsdxSH1Hj0q",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.920Z"
+    },
+    {
+      "id": "voter-63",
+      "username": "AIMS_STUDENT_063",
+      "email": "aims_student_063@aims.edu",
+      "passwordHash": "$2b$10$/S5VZykqWQ85PyjGciFI2evQttVhZLFzC1rAlI9BNrmUrX.8dtZOa",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:35.986Z"
+    },
+    {
+      "id": "voter-64",
+      "username": "AIMS_STUDENT_064",
+      "email": "aims_student_064@aims.edu",
+      "passwordHash": "$2b$10$IlpWcUcspbAcJATUGrttruGBHLsc7zNHCothpVXZWr.raocl2Zohm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.053Z"
+    },
+    {
+      "id": "voter-65",
+      "username": "AIMS_STUDENT_065",
+      "email": "aims_student_065@aims.edu",
+      "passwordHash": "$2b$10$dfprO0EuMpNaXt3lvPYdzum5R5IEfrz4mRXlMjyzA58vJq8DzVi/6",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.119Z"
+    },
+    {
+      "id": "voter-66",
+      "username": "AIMS_STUDENT_066",
+      "email": "aims_student_066@aims.edu",
+      "passwordHash": "$2b$10$BEz9cM/9xBu7.RFjRIxN1uEuWOUpfFYgs1wibDowSG50K49cHSKv2",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.186Z"
+    },
+    {
+      "id": "voter-67",
+      "username": "AIMS_STUDENT_067",
+      "email": "aims_student_067@aims.edu",
+      "passwordHash": "$2b$10$qBkewDmAxjSAoN0UwF/ube5z9EAwrEUexDMl/.E7HGJrUlYqu2fQK",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.252Z"
+    },
+    {
+      "id": "voter-68",
+      "username": "AIMS_STUDENT_068",
+      "email": "aims_student_068@aims.edu",
+      "passwordHash": "$2b$10$Czqv4VExloP/NSw3qMrGGeSNcs/ymn2ONUxMEQ2TP1Km44EcyCi/q",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.318Z"
+    },
+    {
+      "id": "voter-69",
+      "username": "AIMS_STUDENT_069",
+      "email": "aims_student_069@aims.edu",
+      "passwordHash": "$2b$10$2g/NfxJ8n1HL2kAykrK8.u7C2XxZ9AS24hWkCKAw/uDE58LoQZn3G",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.385Z"
+    },
+    {
+      "id": "voter-70",
+      "username": "AIMS_STUDENT_070",
+      "email": "aims_student_070@aims.edu",
+      "passwordHash": "$2b$10$F2Do4KU7T1rp/Aa8EqCWBe3Ug7v76XmWb2wTrpCgcb4.5TsCWhzOW",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.451Z"
+    },
+    {
+      "id": "voter-71",
+      "username": "AIMS_STUDENT_071",
+      "email": "aims_student_071@aims.edu",
+      "passwordHash": "$2b$10$F2AFIrFSYhaBRtRkTX96ButT7KTgR1CLxQGZKaUrGMJOaC.HVtfYe",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.518Z"
+    },
+    {
+      "id": "voter-72",
+      "username": "AIMS_STUDENT_072",
+      "email": "aims_student_072@aims.edu",
+      "passwordHash": "$2b$10$UoTssG2B/XdRzDTwn6dyEOn.ZPIasCEhHmWgQLpI6C6JhcWcEcgai",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.586Z"
+    },
+    {
+      "id": "voter-73",
+      "username": "AIMS_STUDENT_073",
+      "email": "aims_student_073@aims.edu",
+      "passwordHash": "$2b$10$UU9rG1g7ivIRWdLnZBYSBuyzgghn/ISRPwTLrDwClJvZm/NUA1ksW",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.652Z"
+    },
+    {
+      "id": "voter-74",
+      "username": "AIMS_STUDENT_074",
+      "email": "aims_student_074@aims.edu",
+      "passwordHash": "$2b$10$hRSnNDum50WxC6aJpI.6AOBfjcnygSxRwMQ1W3EMNswgQRl30pD7a",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.717Z"
+    },
+    {
+      "id": "voter-75",
+      "username": "AIMS_STUDENT_075",
+      "email": "aims_student_075@aims.edu",
+      "passwordHash": "$2b$10$6BMJd4ZeZ5BnQCZNcLgDQ.plR1WIYDX4QAsnF5RHKpdc64SC7C9G6",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.783Z"
+    },
+    {
+      "id": "voter-76",
+      "username": "AIMS_STUDENT_076",
+      "email": "aims_student_076@aims.edu",
+      "passwordHash": "$2b$10$fWOrKkUneVp/K7VCO9.Squ8daFrsK59B8ZORp7GMF8cnkLEBBB7IG",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.850Z"
+    },
+    {
+      "id": "voter-77",
+      "username": "AIMS_STUDENT_077",
+      "email": "aims_student_077@aims.edu",
+      "passwordHash": "$2b$10$qQmcplhmP4q1UQG3gTB60OUr5v0RQeflLA3gWHMn7ElDLzerpYyyu",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.916Z"
+    },
+    {
+      "id": "voter-78",
+      "username": "AIMS_STUDENT_078",
+      "email": "aims_student_078@aims.edu",
+      "passwordHash": "$2b$10$85l1hqC9di9gvFExujsuoeAMed9IrvZ4aMK23OUCm9uG2S7PF.Hqa",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:36.983Z"
+    },
+    {
+      "id": "voter-79",
+      "username": "AIMS_STUDENT_079",
+      "email": "aims_student_079@aims.edu",
+      "passwordHash": "$2b$10$X6D8o/s9o/f85PKPtjsIDeS5DXKmjMnznCbW5CeMwhBPDxGVU.JFW",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.049Z"
+    },
+    {
+      "id": "voter-80",
+      "username": "AIMS_STUDENT_080",
+      "email": "aims_student_080@aims.edu",
+      "passwordHash": "$2b$10$B.aUGsLi5wa/H2MbOHD8i.URxUTI8Xb95L63NwkZ6Zn7qGZDBpCgK",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.115Z"
+    },
+    {
+      "id": "voter-81",
+      "username": "AIMS_STUDENT_081",
+      "email": "aims_student_081@aims.edu",
+      "passwordHash": "$2b$10$mXBQoKVY5rsMsr9TNvwC2.yP7r4w3m0FpCIebLoq9t3PoMzajkeQC",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.182Z"
+    },
+    {
+      "id": "voter-82",
+      "username": "AIMS_STUDENT_082",
+      "email": "aims_student_082@aims.edu",
+      "passwordHash": "$2b$10$LgjbP6pC1DKHq.nQ9rdS0u9LOvfwKAzvqFNnpMRYMDT6NWbrDalfS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.248Z"
+    },
+    {
+      "id": "voter-83",
+      "username": "AIMS_STUDENT_083",
+      "email": "aims_student_083@aims.edu",
+      "passwordHash": "$2b$10$KM0i779jANwo06kjbkAm.OagWtJDafkaMKQsZADliRGZYydrnyUHi",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.315Z"
+    },
+    {
+      "id": "voter-84",
+      "username": "AIMS_STUDENT_084",
+      "email": "aims_student_084@aims.edu",
+      "passwordHash": "$2b$10$fbIR.uQ1/NI5kVxsThlZXeE2oJEJQIk5An0KAqKu21unXK.r5P/ha",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.382Z"
+    },
+    {
+      "id": "voter-85",
+      "username": "AIMS_STUDENT_085",
+      "email": "aims_student_085@aims.edu",
+      "passwordHash": "$2b$10$B3544m0TUEvcnlpOSit.J.agUDlHjrooQfYMd8jh1kpQEerGKYpvS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.448Z"
+    },
+    {
+      "id": "voter-86",
+      "username": "AIMS_STUDENT_086",
+      "email": "aims_student_086@aims.edu",
+      "passwordHash": "$2b$10$Hmk2EWKvXWeu1lMQMPA/nOTdr9sYYWYEYUN1rPDoLQZMunFD68XMC",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.514Z"
+    },
+    {
+      "id": "voter-87",
+      "username": "AIMS_STUDENT_087",
+      "email": "aims_student_087@aims.edu",
+      "passwordHash": "$2b$10$0V/30iCn5e2FgwK.wpjjueR8Go0iaZvovUZBStlVhZkJJSZvP3LXa",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.580Z"
+    },
+    {
+      "id": "voter-88",
+      "username": "AIMS_STUDENT_088",
+      "email": "aims_student_088@aims.edu",
+      "passwordHash": "$2b$10$8E8tcQdf4zEjIdxdCMuaDOfzoICJKqYJT0zb.zRlWng2V5c68BW4e",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.646Z"
+    },
+    {
+      "id": "voter-89",
+      "username": "AIMS_STUDENT_089",
+      "email": "aims_student_089@aims.edu",
+      "passwordHash": "$2b$10$2uk2iFLHQXxMyoTaimgxXeeh./yj05ZWwGuII4RgO2l4MIX7rJHnm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.712Z"
+    },
+    {
+      "id": "voter-90",
+      "username": "AIMS_STUDENT_090",
+      "email": "aims_student_090@aims.edu",
+      "passwordHash": "$2b$10$n.eN7xK8rCCNKHObT6YnAeSo7igrH.2SGHI1qOC20g4axsiJLfGgW",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.778Z"
+    },
+    {
+      "id": "voter-91",
+      "username": "AIMS_STUDENT_091",
+      "email": "aims_student_091@aims.edu",
+      "passwordHash": "$2b$10$BPFBGzPqEQdcPOk478qgEONhy11lfY27L/aXoohlAndDVt9hJVz..",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.844Z"
+    },
+    {
+      "id": "voter-92",
+      "username": "AIMS_STUDENT_092",
+      "email": "aims_student_092@aims.edu",
+      "passwordHash": "$2b$10$MOklI5SIoMXr7.zr1y2dp.zyHCVer.6CC2k1lJfC.YquqhQ/mg5zG",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.911Z"
+    },
+    {
+      "id": "voter-93",
+      "username": "AIMS_STUDENT_093",
+      "email": "aims_student_093@aims.edu",
+      "passwordHash": "$2b$10$Cufz1V7X7f0NcvWzYI5NWecdbimj16rlw8NxZAg2gnWPMGuNjRQCO",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:37.977Z"
+    },
+    {
+      "id": "voter-94",
+      "username": "AIMS_STUDENT_094",
+      "email": "aims_student_094@aims.edu",
+      "passwordHash": "$2b$10$WHlA9OQlaiB2EQxtMYmWceN8ApvCxrvNM7wmmMey9Wyew3bLI29ua",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.044Z"
+    },
+    {
+      "id": "voter-95",
+      "username": "AIMS_STUDENT_095",
+      "email": "aims_student_095@aims.edu",
+      "passwordHash": "$2b$10$U550IKF8kRKZYvnCbU28neAdPZn8bxCNTAejlNq230MEquGz4Up52",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.110Z"
+    },
+    {
+      "id": "voter-96",
+      "username": "AIMS_STUDENT_096",
+      "email": "aims_student_096@aims.edu",
+      "passwordHash": "$2b$10$FHlRftyY.pAKb7Aq2EdSZum9jT8FBOJY6UNhBRlTAcZtgXCNxIN0y",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.176Z"
+    },
+    {
+      "id": "voter-97",
+      "username": "AIMS_STUDENT_097",
+      "email": "aims_student_097@aims.edu",
+      "passwordHash": "$2b$10$hImg5i3gKGLfeTJDHPLCje9h0HsnFV0CnAfRLdR4vq4nipDFOf9w.",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.244Z"
+    },
+    {
+      "id": "voter-98",
+      "username": "AIMS_STUDENT_098",
+      "email": "aims_student_098@aims.edu",
+      "passwordHash": "$2b$10$vKJMTssc3xIWUTxjS4cxQ.30fNUuMoIMmJymX3ObsmiQZkB13wvFq",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.311Z"
+    },
+    {
+      "id": "voter-99",
+      "username": "AIMS_STUDENT_099",
+      "email": "aims_student_099@aims.edu",
+      "passwordHash": "$2b$10$ANTY120Hx5qVioqz6tApQeUQeU7ZUoaVvUXP/WIbxCYJxPmvSXCTe",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.377Z"
+    },
+    {
+      "id": "voter-100",
+      "username": "AIMS_STUDENT_100",
+      "email": "aims_student_100@aims.edu",
+      "passwordHash": "$2b$10$S2E9qXZ2mD1ZTySMe9pgmuVyI36RjoR7IG9vnyhs66gJORfch3JMa",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.443Z"
+    },
+    {
+      "id": "voter-101",
+      "username": "AIMS_STUDENT_101",
+      "email": "aims_student_101@aims.edu",
+      "passwordHash": "$2b$10$AVaburx6j4MQILwJrUCdmOEIQBC0plJ1gmnCkD0xUZhgp.8dlvQXu",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.509Z"
+    },
+    {
+      "id": "voter-102",
+      "username": "AIMS_STUDENT_102",
+      "email": "aims_student_102@aims.edu",
+      "passwordHash": "$2b$10$LAJTOtxjfS0fBjnYc88qs.KOQ046/qUBBz6Q.TORt3gFuLKssVvrm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.575Z"
+    },
+    {
+      "id": "voter-103",
+      "username": "AIMS_STUDENT_103",
+      "email": "aims_student_103@aims.edu",
+      "passwordHash": "$2b$10$3Bk.KtdqI53ElVBRcrej1uttVz8Gp2QfDR13gy15mnviomXY7CdzC",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.641Z"
+    },
+    {
+      "id": "voter-104",
+      "username": "AIMS_STUDENT_104",
+      "email": "aims_student_104@aims.edu",
+      "passwordHash": "$2b$10$Vze/lHPXmI3bCu7UeZiKY.J3EgSUulgMBVcRlV6S5LbDYwKnIR50m",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.708Z"
+    },
+    {
+      "id": "voter-105",
+      "username": "AIMS_STUDENT_105",
+      "email": "aims_student_105@aims.edu",
+      "passwordHash": "$2b$10$CDXYUjLPKK2ZeTOXpJ89Ze9zsZ2Nyf6/.ZUVU4Dm5fGF40hU4nJGm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.774Z"
+    },
+    {
+      "id": "voter-106",
+      "username": "AIMS_STUDENT_106",
+      "email": "aims_student_106@aims.edu",
+      "passwordHash": "$2b$10$i/D3VwndDvcOIdJvG105GuFmqLb5tCvM8XzqLiZm/2B2qvu4Bi3A2",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.840Z"
+    },
+    {
+      "id": "voter-107",
+      "username": "AIMS_STUDENT_107",
+      "email": "aims_student_107@aims.edu",
+      "passwordHash": "$2b$10$t6o6d6vJ2FQkk/aF7.PeG.Kx.f1x0Wnoa6jcaUsWjNn5ANfKior02",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.906Z"
+    },
+    {
+      "id": "voter-108",
+      "username": "AIMS_STUDENT_108",
+      "email": "aims_student_108@aims.edu",
+      "passwordHash": "$2b$10$cPiLcsiFrmlL/jBi52tkiOKpUkOt6nHKZjb2UqNauxB9UngwYJPYO",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:38.973Z"
+    },
+    {
+      "id": "voter-109",
+      "username": "AIMS_STUDENT_109",
+      "email": "aims_student_109@aims.edu",
+      "passwordHash": "$2b$10$V/8qyGygkQJ3HWn4AjXafueTOJuPHx514MTF1JiPWWtzlPApfcRFu",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.039Z"
+    },
+    {
+      "id": "voter-110",
+      "username": "AIMS_STUDENT_110",
+      "email": "aims_student_110@aims.edu",
+      "passwordHash": "$2b$10$1eOV2mST42qKWrvvQmHtJekM3g2vbkcc9zuI9Ot1yAWjeGvMPcgs.",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.106Z"
+    },
+    {
+      "id": "voter-111",
+      "username": "AIMS_STUDENT_111",
+      "email": "aims_student_111@aims.edu",
+      "passwordHash": "$2b$10$hW95FofPIj5BK/ChUXO4O.aIuHAje3R.ID1O/884wNj8pNtTECScK",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.172Z"
+    },
+    {
+      "id": "voter-112",
+      "username": "AIMS_STUDENT_112",
+      "email": "aims_student_112@aims.edu",
+      "passwordHash": "$2b$10$kLIPGq.wXygZgOiAkjNCqOzjVBYs8L7dZv2wtH7AOcnk80KSFXFym",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.238Z"
+    },
+    {
+      "id": "voter-113",
+      "username": "AIMS_STUDENT_113",
+      "email": "aims_student_113@aims.edu",
+      "passwordHash": "$2b$10$gaHNOsjt2zUh23nZN4GCZOUts.mdWf9k1OOiUoYKY3u9ph/uwyE5m",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.305Z"
+    },
+    {
+      "id": "voter-114",
+      "username": "AIMS_STUDENT_114",
+      "email": "aims_student_114@aims.edu",
+      "passwordHash": "$2b$10$96YGSF7PGsp.Ur/2UqG9We6M.xqUqQRzzhwhFOaS5YWqqx4HbnbRG",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.371Z"
+    },
+    {
+      "id": "voter-115",
+      "username": "AIMS_STUDENT_115",
+      "email": "aims_student_115@aims.edu",
+      "passwordHash": "$2b$10$LxloYcllpTIZ8twVxzKKCOtgFDgQftNxlLTYBKhvtgEb0uWA0I2Gm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.438Z"
+    },
+    {
+      "id": "voter-116",
+      "username": "AIMS_STUDENT_116",
+      "email": "aims_student_116@aims.edu",
+      "passwordHash": "$2b$10$IIzc6lomfJ.EGtd8GCMz2.t3uUOQboF.sCejQFAOpkehec3Mrj0FC",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.504Z"
+    },
+    {
+      "id": "voter-117",
+      "username": "AIMS_STUDENT_117",
+      "email": "aims_student_117@aims.edu",
+      "passwordHash": "$2b$10$4F9vmpQMHfc8Xpb11eAt3eShZO7uvI2lSBd05gtYyRSvg2tVmbi3u",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.572Z"
+    },
+    {
+      "id": "voter-118",
+      "username": "AIMS_STUDENT_118",
+      "email": "aims_student_118@aims.edu",
+      "passwordHash": "$2b$10$HM1SOFF8wl0rqbQm0j.n..O1yKNc8jY0Ngm4kp7A9GSdRCu/8IG1e",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.638Z"
+    },
+    {
+      "id": "voter-119",
+      "username": "AIMS_STUDENT_119",
+      "email": "aims_student_119@aims.edu",
+      "passwordHash": "$2b$10$1MpONlfY/oJyPR.fQQJx7u5DNdOiojjj9zVbhnGFVMovmhxDLdWm2",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.704Z"
+    },
+    {
+      "id": "voter-120",
+      "username": "AIMS_STUDENT_120",
+      "email": "aims_student_120@aims.edu",
+      "passwordHash": "$2b$10$PLxiRdFkJd2/v5UymFhBSOmU4ib.NJ.UTyM6apTtDnwDAM.rFjx0C",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.771Z"
+    },
+    {
+      "id": "voter-121",
+      "username": "AIMS_STUDENT_121",
+      "email": "aims_student_121@aims.edu",
+      "passwordHash": "$2b$10$nTgptmXGxbOStQBkI7V1d.mx9DtX7qSFBdVQ2heTfnyNdn/7MVmF6",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.837Z"
+    },
+    {
+      "id": "voter-122",
+      "username": "AIMS_STUDENT_122",
+      "email": "aims_student_122@aims.edu",
+      "passwordHash": "$2b$10$TGpNcqhdpAu688QGgUogQuRPV7Yx8lqUDiNDB1VTh5/IZtsI1Utm6",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.904Z"
+    },
+    {
+      "id": "voter-123",
+      "username": "AIMS_STUDENT_123",
+      "email": "aims_student_123@aims.edu",
+      "passwordHash": "$2b$10$yFBh2TjH9B60gkhfP9P7eOVF03/rPzgIeB34.rDzI9nSFuoqJ0cDm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:39.970Z"
+    },
+    {
+      "id": "voter-124",
+      "username": "AIMS_STUDENT_124",
+      "email": "aims_student_124@aims.edu",
+      "passwordHash": "$2b$10$E.tiqi/W3PshsiNEiAifgeZ6y8bKn0eumBBeh1n16wsiDKKGKJr9e",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.037Z"
+    },
+    {
+      "id": "voter-125",
+      "username": "AIMS_STUDENT_125",
+      "email": "aims_student_125@aims.edu",
+      "passwordHash": "$2b$10$OpP3yL06Ost5BRt7O0SCCeDgK/iXYbaQG5q0IJkMi8Hbh4lh38cOO",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.104Z"
+    },
+    {
+      "id": "voter-126",
+      "username": "AIMS_STUDENT_126",
+      "email": "aims_student_126@aims.edu",
+      "passwordHash": "$2b$10$8LmKT1v9yHUc6WRbqcrIPenrsYVeGQOZDaydPY60PQ0gZT0JWKb.6",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.170Z"
+    },
+    {
+      "id": "voter-127",
+      "username": "AIMS_STUDENT_127",
+      "email": "aims_student_127@aims.edu",
+      "passwordHash": "$2b$10$H344Ukwt9Ydn/Xpjgtzh5utv0ArWnmKbVGjnS6O0vFZ0ZQ.7edydS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.236Z"
+    },
+    {
+      "id": "voter-128",
+      "username": "AIMS_STUDENT_128",
+      "email": "aims_student_128@aims.edu",
+      "passwordHash": "$2b$10$cGXCy8P7QIX4ntKxgbnlfuAEHxQHsfIYN4ns8Tt8MUk75lrnvz0dq",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.302Z"
+    },
+    {
+      "id": "voter-129",
+      "username": "AIMS_STUDENT_129",
+      "email": "aims_student_129@aims.edu",
+      "passwordHash": "$2b$10$fxroFpdS2izjDDOu3Fe2quA6se0vd7rY7qtE02uubjCKpD.AahyHS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.369Z"
+    },
+    {
+      "id": "voter-130",
+      "username": "AIMS_STUDENT_130",
+      "email": "aims_student_130@aims.edu",
+      "passwordHash": "$2b$10$/jBI6b6sGCAlhzV8F8Z14eKAxr7R0A/QB7Aww8XW95g9YcTfQaq8K",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.435Z"
+    },
+    {
+      "id": "voter-131",
+      "username": "AIMS_STUDENT_131",
+      "email": "aims_student_131@aims.edu",
+      "passwordHash": "$2b$10$uO/kCy2ntBHFqRHci7jQjeG4INA8NCvqrJ/5zWPyNN/2EO5ylIAJS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.501Z"
+    },
+    {
+      "id": "voter-132",
+      "username": "AIMS_STUDENT_132",
+      "email": "aims_student_132@aims.edu",
+      "passwordHash": "$2b$10$WeJaPxQWCjCRyLoVTldL5eRBCS2UAIaeYxuWTDrUndU7Yy0wUy7nC",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.568Z"
+    },
+    {
+      "id": "voter-133",
+      "username": "AIMS_STUDENT_133",
+      "email": "aims_student_133@aims.edu",
+      "passwordHash": "$2b$10$OJaT0tbrPXLkToyqALgwPutdNHgoOOTxm0ppW/ZVZgjtdRb2.moSS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.634Z"
+    },
+    {
+      "id": "voter-134",
+      "username": "AIMS_STUDENT_134",
+      "email": "aims_student_134@aims.edu",
+      "passwordHash": "$2b$10$0SKjp96yX9L8ujaNX3gWUeNBJ4pJagqhRVDQ/JwjZMDo3Ng6EPJka",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.700Z"
+    },
+    {
+      "id": "voter-135",
+      "username": "AIMS_STUDENT_135",
+      "email": "aims_student_135@aims.edu",
+      "passwordHash": "$2b$10$iOW/2JWFhzgm/sSCMHrLGOvItnISKznjj0Cztuq3jCykP7EYvffOi",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.767Z"
+    },
+    {
+      "id": "voter-136",
+      "username": "AIMS_STUDENT_136",
+      "email": "aims_student_136@aims.edu",
+      "passwordHash": "$2b$10$hfB1IVAFM8drp1vVAaUZXu0XWCGPJaHzSmARb6W3dDfiBp/WXxRba",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.833Z"
+    },
+    {
+      "id": "voter-137",
+      "username": "AIMS_STUDENT_137",
+      "email": "aims_student_137@aims.edu",
+      "passwordHash": "$2b$10$qNM/kUk/tOldkA37mI0X0.5APxCfXl0q468oODUV1uYBDcl58x3pq",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.899Z"
+    },
+    {
+      "id": "voter-138",
+      "username": "AIMS_STUDENT_138",
+      "email": "aims_student_138@aims.edu",
+      "passwordHash": "$2b$10$sIQ70/qIylETXHQSFOTVpeSUR5E1XzbdfxbfdLX2yg7MCg7nJEh8q",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:40.966Z"
+    },
+    {
+      "id": "voter-139",
+      "username": "AIMS_STUDENT_139",
+      "email": "aims_student_139@aims.edu",
+      "passwordHash": "$2b$10$JmLe5joLd5G7QecreSAn0uEPL6psquNQUHhwnjTzGmITX3eMu/r4O",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:41.032Z"
+    },
+    {
+      "id": "voter-140",
+      "username": "AIMS_STUDENT_140",
+      "email": "aims_student_140@aims.edu",
+      "passwordHash": "$2b$10$G6fDtt1qYg2aF1zFBSB2f.Y7CE2tn6XEfnaf/22wczAEOBTHH.i42",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:41.098Z"
+    },
+    {
+      "id": "voter-141",
+      "username": "AIMS_STUDENT_141",
+      "email": "aims_student_141@aims.edu",
+      "passwordHash": "$2b$10$GwMyd5HQW7b4ZRJqw.gsYu/Pxi2yc5.UBQXiuo64yH6mpixcJ88nm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:41.166Z"
+    },
+    {
+      "id": "voter-142",
+      "username": "AIMS_STUDENT_142",
+      "email": "aims_student_142@aims.edu",
+      "passwordHash": "$2b$10$TQH8De0yj/2hdoGT33B8YO42pEACFKSB4hHGGt1ARUNQ7vYOXPgxi",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:41.232Z"
+    },
+    {
+      "id": "voter-143",
+      "username": "AIMS_STUDENT_143",
+      "email": "aims_student_143@aims.edu",
+      "passwordHash": "$2b$10$7LqwOSD5xYBND1h8vq1lSuRX8GzeN5rhLxATAfHNX2jS2TvXejMx.",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:41.299Z"
+    },
+    {
+      "id": "voter-144",
+      "username": "AIMS_STUDENT_144",
+      "email": "aims_student_144@aims.edu",
+      "passwordHash": "$2b$10$6GT/XD4jbHWrbtp8kqecnORac62qGMeCmhgollOhT7OILksUUJFfm",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:41.365Z"
+    },
+    {
+      "id": "voter-145",
+      "username": "AIMS_STUDENT_145",
+      "email": "aims_student_145@aims.edu",
+      "passwordHash": "$2b$10$j2VokM1MHbKzxsFi9Z.6qezKlBxSukwjsoq00NT9TFNu6Ts/Laph.",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:41.431Z"
+    },
+    {
+      "id": "voter-146",
+      "username": "AIMS_STUDENT_146",
+      "email": "aims_student_146@aims.edu",
+      "passwordHash": "$2b$10$rbK9b1DjZrFtbnofpSU6n.RvGaUzF3FVk2i.oZZMwwmM2EtgVlGTi",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:41.498Z"
+    },
+    {
+      "id": "voter-147",
+      "username": "AIMS_STUDENT_147",
+      "email": "aims_student_147@aims.edu",
+      "passwordHash": "$2b$10$bW3pVG6ShS2I/C9o2r.OhOBA/CVpUpUoVDHtQcCeFvKUT3GP9SkLK",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:41.564Z"
+    },
+    {
+      "id": "voter-148",
+      "username": "AIMS_STUDENT_148",
+      "email": "aims_student_148@aims.edu",
+      "passwordHash": "$2b$10$M8EdHKteBeuY8a6kWPMpMONu7zC.leslTRNm38SQ1tqpiMBs2TrmW",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:41.631Z"
+    },
+    {
+      "id": "voter-149",
+      "username": "AIMS_STUDENT_149",
+      "email": "aims_student_149@aims.edu",
+      "passwordHash": "$2b$10$94BKZEJpdPXxOKIGO3fYW.Sy.tFMMzA.eKakH7afD2xo9XG9dM1ie",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:41.698Z"
+    },
+    {
+      "id": "voter-150",
+      "username": "AIMS_STUDENT_150",
+      "email": "aims_student_150@aims.edu",
+      "passwordHash": "$2b$10$7rsBJKV220z1egX1fRz54ulleQRL8dB/wQMt7UgVlRhFzvANkd5yS",
+      "role": "voter",
+      "hasVoted": [],
+      "createdAt": "2026-05-15T06:42:41.765Z"
+    }
+  ],
+  "candidates": [
+    {
+      "id": "1",
+      "name": "Natalie Dian B. Buan",
+      "party": "UNITY",
+      "position": "President",
+      "age": 19,
+      "bio": "Experienced leader advocating for national unity and economic growth.",
+      "photo": null,
+      "voteCount": 1
+    },
+    {
+      "id": "2",
+      "name": "Fatima Pili",
+      "party": "PROGRESSIVE",
+      "position": "President",
+      "age": 21,
+      "bio": "A champion for environmental sustainability and digital transformation.",
+      "photo": null,
+      "voteCount": 0
+    },
+    {
+      "id": "3",
+      "name": "Lyra Castillo",
+      "party": "UNITY",
+      "position": "Vice President",
+      "age": 24,
+      "bio": "Dedicated public servant focusing on education reform.",
+      "photo": null,
+      "voteCount": 1
+    },
+    {
+      "id": "4",
+      "name": "Michael Hernandez",
+      "party": "PROGRESSIVE",
+      "position": "Sgt Arms",
+      "age": 20,
+      "bio": "Promoting security and discipline within the organization.",
+      "photo": null,
+      "voteCount": 1
+    },
+    {
+      "id": "5",
+      "name": "Juls Jacinto",
+      "party": "UNITY",
+      "position": "Representative",
+      "age": 22,
+      "bio": "Voice for the community and social justice.",
+      "photo": null,
+      "voteCount": 1
+    }
+  ],
+  "voteRecords": [
+    {
+      "id": "1778829802443",
+      "voterId": "voter-1",
+      "voterName": "AIMS_STUDENT_001",
+      "candidateId": "1",
+      "candidateName": "Natalie Dian B. Buan",
+      "party": "UNITY",
+      "position": "President",
+      "timestamp": "2026-05-15T07:23:22.443Z"
+    },
+    {
+      "id": "1778829812707",
+      "voterId": "voter-1",
+      "voterName": "AIMS_STUDENT_001",
+      "candidateId": "3",
+      "candidateName": "Lyra Castillo",
+      "party": "UNITY",
+      "position": "Vice President",
+      "timestamp": "2026-05-15T07:23:32.707Z"
+    },
+    {
+      "id": "1778829822347",
+      "voterId": "voter-1",
+      "voterName": "AIMS_STUDENT_001",
+      "candidateId": "5",
+      "candidateName": "Juls Jacinto",
+      "party": "UNITY",
+      "position": "Representative",
+      "timestamp": "2026-05-15T07:23:42.347Z"
+    },
+    {
+      "id": "1778829827932",
+      "voterId": "voter-1",
+      "voterName": "AIMS_STUDENT_001",
+      "candidateId": "4",
+      "candidateName": "Michael Hernandez",
+      "party": "PROGRESSIVE",
+      "position": "Sgt Arms",
+      "timestamp": "2026-05-15T07:23:47.932Z"
+    }
+  ],
+  "settings": {
+    "locked": false
+  },
+  "seededCredentials": [
+    {
+      "username": "AIMS_STUDENT_001",
+      "password": "jMLbIYBA"
+    },
+    {
+      "username": "AIMS_STUDENT_002",
+      "password": "4uG6LPFH"
+    },
+    {
+      "username": "AIMS_STUDENT_003",
+      "password": "7fbQlE15"
+    },
+    {
+      "username": "AIMS_STUDENT_004",
+      "password": "rbF7Wkvt"
+    },
+    {
+      "username": "AIMS_STUDENT_005",
+      "password": "gkeVvrMg"
+    },
+    {
+      "username": "AIMS_STUDENT_006",
+      "password": "Mu9RYC8F"
+    },
+    {
+      "username": "AIMS_STUDENT_007",
+      "password": "8nYlwPl4"
+    },
+    {
+      "username": "AIMS_STUDENT_008",
+      "password": "rnZfVnyD"
+    },
+    {
+      "username": "AIMS_STUDENT_009",
+      "password": "IQy66dWI"
+    },
+    {
+      "username": "AIMS_STUDENT_010",
+      "password": "HDP6A0Me"
+    },
+    {
+      "username": "AIMS_STUDENT_011",
+      "password": "UPlzdRzo"
+    },
+    {
+      "username": "AIMS_STUDENT_012",
+      "password": "lsZ4CLRf"
+    },
+    {
+      "username": "AIMS_STUDENT_013",
+      "password": "2wDJMR9X"
+    },
+    {
+      "username": "AIMS_STUDENT_014",
+      "password": "grRFEMMx"
+    },
+    {
+      "username": "AIMS_STUDENT_015",
+      "password": "lfuG5igd"
+    },
+    {
+      "username": "AIMS_STUDENT_016",
+      "password": "icRI93Xi"
+    },
+    {
+      "username": "AIMS_STUDENT_017",
+      "password": "jSrXa2iK"
+    },
+    {
+      "username": "AIMS_STUDENT_018",
+      "password": "iU25G9MP"
+    },
+    {
+      "username": "AIMS_STUDENT_019",
+      "password": "rw9XHbgB"
+    },
+    {
+      "username": "AIMS_STUDENT_020",
+      "password": "3hchp9SV"
+    },
+    {
+      "username": "AIMS_STUDENT_021",
+      "password": "Kywn8zr1"
+    },
+    {
+      "username": "AIMS_STUDENT_022",
+      "password": "Yt68IjKD"
+    },
+    {
+      "username": "AIMS_STUDENT_023",
+      "password": "TO7coXSu"
+    },
+    {
+      "username": "AIMS_STUDENT_024",
+      "password": "fAlHjAl8"
+    },
+    {
+      "username": "AIMS_STUDENT_025",
+      "password": "0t3a0peC"
+    },
+    {
+      "username": "AIMS_STUDENT_026",
+      "password": "Hvciiioo"
+    },
+    {
+      "username": "AIMS_STUDENT_027",
+      "password": "91pFqgKP"
+    },
+    {
+      "username": "AIMS_STUDENT_028",
+      "password": "GdyVhjh9"
+    },
+    {
+      "username": "AIMS_STUDENT_029",
+      "password": "aSWfIbVk"
+    },
+    {
+      "username": "AIMS_STUDENT_030",
+      "password": "P9V13KN0"
+    },
+    {
+      "username": "AIMS_STUDENT_031",
+      "password": "GXE7dASm"
+    },
+    {
+      "username": "AIMS_STUDENT_032",
+      "password": "BRvoAGwX"
+    },
+    {
+      "username": "AIMS_STUDENT_033",
+      "password": "aVsmudwM"
+    },
+    {
+      "username": "AIMS_STUDENT_034",
+      "password": "FV8YCWw0"
+    },
+    {
+      "username": "AIMS_STUDENT_035",
+      "password": "Yncm085D"
+    },
+    {
+      "username": "AIMS_STUDENT_036",
+      "password": "nbsO6XGY"
+    },
+    {
+      "username": "AIMS_STUDENT_037",
+      "password": "7ziIjw2D"
+    },
+    {
+      "username": "AIMS_STUDENT_038",
+      "password": "NxJBvUxM"
+    },
+    {
+      "username": "AIMS_STUDENT_039",
+      "password": "fz8CpAxy"
+    },
+    {
+      "username": "AIMS_STUDENT_040",
+      "password": "BBzHw3uy"
+    },
+    {
+      "username": "AIMS_STUDENT_041",
+      "password": "DXCtp3A8"
+    },
+    {
+      "username": "AIMS_STUDENT_042",
+      "password": "qRfKlaqo"
+    },
+    {
+      "username": "AIMS_STUDENT_043",
+      "password": "qbgDiHth"
+    },
+    {
+      "username": "AIMS_STUDENT_044",
+      "password": "LQPEu9oQ"
+    },
+    {
+      "username": "AIMS_STUDENT_045",
+      "password": "bawSPaBs"
+    },
+    {
+      "username": "AIMS_STUDENT_046",
+      "password": "WnPH3NWd"
+    },
+    {
+      "username": "AIMS_STUDENT_047",
+      "password": "AOeHnF8m"
+    },
+    {
+      "username": "AIMS_STUDENT_048",
+      "password": "JamStxim"
+    },
+    {
+      "username": "AIMS_STUDENT_049",
+      "password": "rfbzqLca"
+    },
+    {
+      "username": "AIMS_STUDENT_050",
+      "password": "IBs1QiEp"
+    },
+    {
+      "username": "AIMS_STUDENT_051",
+      "password": "pA2caUaD"
+    },
+    {
+      "username": "AIMS_STUDENT_052",
+      "password": "9a7SByQX"
+    },
+    {
+      "username": "AIMS_STUDENT_053",
+      "password": "XovrVhUK"
+    },
+    {
+      "username": "AIMS_STUDENT_054",
+      "password": "IZAXjSEX"
+    },
+    {
+      "username": "AIMS_STUDENT_055",
+      "password": "Lmr7n3R3"
+    },
+    {
+      "username": "AIMS_STUDENT_056",
+      "password": "KAbAfFyp"
+    },
+    {
+      "username": "AIMS_STUDENT_057",
+      "password": "E9e3HAkt"
+    },
+    {
+      "username": "AIMS_STUDENT_058",
+      "password": "oespYB8d"
+    },
+    {
+      "username": "AIMS_STUDENT_059",
+      "password": "nSWvoFhF"
+    },
+    {
+      "username": "AIMS_STUDENT_060",
+      "password": "8iwE7Bb6"
+    },
+    {
+      "username": "AIMS_STUDENT_061",
+      "password": "0cLKlD0j"
+    },
+    {
+      "username": "AIMS_STUDENT_062",
+      "password": "es1uy6IG"
+    },
+    {
+      "username": "AIMS_STUDENT_063",
+      "password": "ZzZJ2iNE"
+    },
+    {
+      "username": "AIMS_STUDENT_064",
+      "password": "GABZYbrG"
+    },
+    {
+      "username": "AIMS_STUDENT_065",
+      "password": "TONgvd1q"
+    },
+    {
+      "username": "AIMS_STUDENT_066",
+      "password": "86wYSorV"
+    },
+    {
+      "username": "AIMS_STUDENT_067",
+      "password": "NYlmIfOi"
+    },
+    {
+      "username": "AIMS_STUDENT_068",
+      "password": "yUf37n4q"
+    },
+    {
+      "username": "AIMS_STUDENT_069",
+      "password": "FwrF6sI2"
+    },
+    {
+      "username": "AIMS_STUDENT_070",
+      "password": "dVWR4y1b"
+    },
+    {
+      "username": "AIMS_STUDENT_071",
+      "password": "25uRnWMj"
+    },
+    {
+      "username": "AIMS_STUDENT_072",
+      "password": "eKWRNcBb"
+    },
+    {
+      "username": "AIMS_STUDENT_073",
+      "password": "j4vUe5ek"
+    },
+    {
+      "username": "AIMS_STUDENT_074",
+      "password": "iz2mzH3X"
+    },
+    {
+      "username": "AIMS_STUDENT_075",
+      "password": "MYHmg96d"
+    },
+    {
+      "username": "AIMS_STUDENT_076",
+      "password": "kCiA9AMZ"
+    },
+    {
+      "username": "AIMS_STUDENT_077",
+      "password": "fyfuU4I2"
+    },
+    {
+      "username": "AIMS_STUDENT_078",
+      "password": "v4VkZ4RM"
+    },
+    {
+      "username": "AIMS_STUDENT_079",
+      "password": "R2GHysHW"
+    },
+    {
+      "username": "AIMS_STUDENT_080",
+      "password": "DQ1gPOh1"
+    },
+    {
+      "username": "AIMS_STUDENT_081",
+      "password": "OXsk6EKA"
+    },
+    {
+      "username": "AIMS_STUDENT_082",
+      "password": "EtN9yTPM"
+    },
+    {
+      "username": "AIMS_STUDENT_083",
+      "password": "5eIHBNfZ"
+    },
+    {
+      "username": "AIMS_STUDENT_084",
+      "password": "xTudSzSP"
+    },
+    {
+      "username": "AIMS_STUDENT_085",
+      "password": "5knWnG97"
+    },
+    {
+      "username": "AIMS_STUDENT_086",
+      "password": "rqO8Qolp"
+    },
+    {
+      "username": "AIMS_STUDENT_087",
+      "password": "yZZHx3IW"
+    },
+    {
+      "username": "AIMS_STUDENT_088",
+      "password": "ajscTK91"
+    },
+    {
+      "username": "AIMS_STUDENT_089",
+      "password": "Rrrx9d3r"
+    },
+    {
+      "username": "AIMS_STUDENT_090",
+      "password": "02asHGto"
+    },
+    {
+      "username": "AIMS_STUDENT_091",
+      "password": "kfTUbfiw"
+    },
+    {
+      "username": "AIMS_STUDENT_092",
+      "password": "cSmaNWCd"
+    },
+    {
+      "username": "AIMS_STUDENT_093",
+      "password": "iwftjT2K"
+    },
+    {
+      "username": "AIMS_STUDENT_094",
+      "password": "Wct10GT4"
+    },
+    {
+      "username": "AIMS_STUDENT_095",
+      "password": "0iXJZTpa"
+    },
+    {
+      "username": "AIMS_STUDENT_096",
+      "password": "u3u8jd4Z"
+    },
+    {
+      "username": "AIMS_STUDENT_097",
+      "password": "SklxCazg"
+    },
+    {
+      "username": "AIMS_STUDENT_098",
+      "password": "dU2Z2IY3"
+    },
+    {
+      "username": "AIMS_STUDENT_099",
+      "password": "8J9vx8T9"
+    },
+    {
+      "username": "AIMS_STUDENT_100",
+      "password": "88mR435d"
+    },
+    {
+      "username": "AIMS_STUDENT_101",
+      "password": "jlvu4W4B"
+    },
+    {
+      "username": "AIMS_STUDENT_102",
+      "password": "zyVoDygp"
+    },
+    {
+      "username": "AIMS_STUDENT_103",
+      "password": "Mxvw24co"
+    },
+    {
+      "username": "AIMS_STUDENT_104",
+      "password": "3xP5IwHR"
+    },
+    {
+      "username": "AIMS_STUDENT_105",
+      "password": "n18VS9dM"
+    },
+    {
+      "username": "AIMS_STUDENT_106",
+      "password": "LZDCEwbj"
+    },
+    {
+      "username": "AIMS_STUDENT_107",
+      "password": "VvmQjUPh"
+    },
+    {
+      "username": "AIMS_STUDENT_108",
+      "password": "Aw2nV3N8"
+    },
+    {
+      "username": "AIMS_STUDENT_109",
+      "password": "WjKNR5wg"
+    },
+    {
+      "username": "AIMS_STUDENT_110",
+      "password": "yrWIOCaK"
+    },
+    {
+      "username": "AIMS_STUDENT_111",
+      "password": "YpxUVSW2"
+    },
+    {
+      "username": "AIMS_STUDENT_112",
+      "password": "mqzriWFn"
+    },
+    {
+      "username": "AIMS_STUDENT_113",
+      "password": "tWVtri4C"
+    },
+    {
+      "username": "AIMS_STUDENT_114",
+      "password": "mp0cHs38"
+    },
+    {
+      "username": "AIMS_STUDENT_115",
+      "password": "M2U0aqiN"
+    },
+    {
+      "username": "AIMS_STUDENT_116",
+      "password": "PY5wv1jI"
+    },
+    {
+      "username": "AIMS_STUDENT_117",
+      "password": "QyeTwSB6"
+    },
+    {
+      "username": "AIMS_STUDENT_118",
+      "password": "mEs4NSjV"
+    },
+    {
+      "username": "AIMS_STUDENT_119",
+      "password": "UcxTGJEZ"
+    },
+    {
+      "username": "AIMS_STUDENT_120",
+      "password": "JgqakYqL"
+    },
+    {
+      "username": "AIMS_STUDENT_121",
+      "password": "x6TP3Bvr"
+    },
+    {
+      "username": "AIMS_STUDENT_122",
+      "password": "fuzuFXBh"
+    },
+    {
+      "username": "AIMS_STUDENT_123",
+      "password": "RvdXqosu"
+    },
+    {
+      "username": "AIMS_STUDENT_124",
+      "password": "Tq3Uz64s"
+    },
+    {
+      "username": "AIMS_STUDENT_125",
+      "password": "pQ3ihjCW"
+    },
+    {
+      "username": "AIMS_STUDENT_126",
+      "password": "ddHlXPsK"
+    },
+    {
+      "username": "AIMS_STUDENT_127",
+      "password": "3qruW9YD"
+    },
+    {
+      "username": "AIMS_STUDENT_128",
+      "password": "PdWCWnZp"
+    },
+    {
+      "username": "AIMS_STUDENT_129",
+      "password": "mr4lJvxR"
+    },
+    {
+      "username": "AIMS_STUDENT_130",
+      "password": "0egp9c8S"
+    },
+    {
+      "username": "AIMS_STUDENT_131",
+      "password": "KTDCZbqy"
+    },
+    {
+      "username": "AIMS_STUDENT_132",
+      "password": "HLMbMtc0"
+    },
+    {
+      "username": "AIMS_STUDENT_133",
+      "password": "rlyHoneW"
+    },
+    {
+      "username": "AIMS_STUDENT_134",
+      "password": "J9SCWldX"
+    },
+    {
+      "username": "AIMS_STUDENT_135",
+      "password": "EGalm7d8"
+    },
+    {
+      "username": "AIMS_STUDENT_136",
+      "password": "pZqqDJ0h"
+    },
+    {
+      "username": "AIMS_STUDENT_137",
+      "password": "ljMRAalE"
+    },
+    {
+      "username": "AIMS_STUDENT_138",
+      "password": "hpZKrkmJ"
+    },
+    {
+      "username": "AIMS_STUDENT_139",
+      "password": "iuCbGVy4"
+    },
+    {
+      "username": "AIMS_STUDENT_140",
+      "password": "yK7XH7Uc"
+    },
+    {
+      "username": "AIMS_STUDENT_141",
+      "password": "BcEZzUM6"
+    },
+    {
+      "username": "AIMS_STUDENT_142",
+      "password": "NivRcZag"
+    },
+    {
+      "username": "AIMS_STUDENT_143",
+      "password": "H7txSXnj"
+    },
+    {
+      "username": "AIMS_STUDENT_144",
+      "password": "nGndUt8o"
+    },
+    {
+      "username": "AIMS_STUDENT_145",
+      "password": "MJN6iSKa"
+    },
+    {
+      "username": "AIMS_STUDENT_146",
+      "password": "RQrU815G"
+    },
+    {
+      "username": "AIMS_STUDENT_147",
+      "password": "6fxq1wkY"
+    },
+    {
+      "username": "AIMS_STUDENT_148",
+      "password": "q7u0L6AY"
+    },
+    {
+      "username": "AIMS_STUDENT_149",
+      "password": "ZpfAIKIc"
+    },
+    {
+      "username": "AIMS_STUDENT_150",
+      "password": "6IBz7ggc"
+    }
+  ]
+}
